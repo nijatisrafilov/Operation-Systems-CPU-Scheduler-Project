@@ -1,0 +1,5 @@
+WORK DIVISION — INDIVIDUAL PROJECT
+
+Nijat Israfilov completed the project individually, including the scheduler
+implementation, test cases, design notes, and presentation. The instructor was
+informed that the project is being completed individually.

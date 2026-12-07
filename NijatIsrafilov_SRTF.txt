@@ -1,0 +1,8 @@
+time 0: running process: 1
+time 1: running process: 1
+time 2: running process: 2
+
+Scheduling algorithm: SRTF
+Average waiting time: 0.50
+Average turnaround time: 2.00
+Average CPU usage: 100.00 %
